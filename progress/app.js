@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
-import {material,GLASS as GL,world,pipeline} from '/progress/pamja.js';
-const $=i=>document.getElementById(i),PRJ='/progress/durres/';
+import {material,GLASS as GL,world,pipeline} from './pamja.js';
+const $=i=>document.getElementById(i),PRJ=new URL('durres/',import.meta.url).href;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 /* ---------- tekstet ---------- */
 const TX={al:{tabs:['Ecuria','Punimet','Vonesat','Brenda','Para / pas'],cams:['Ballore','Pas','Anash','Lart'],load:'Po ngarkohet shtëpia',prep:'Para rifillimit',week:'Java',done:'E bërë',plan:'Sipas planit',nothing:'Ditë pa punë',end:'Shtëpia gati',
