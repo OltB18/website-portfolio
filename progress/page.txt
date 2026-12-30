@@ -68,5 +68,6 @@ header{padding:14px 18px 4px}h1{font-size:20px}header p{display:none}#body{paddi
 <div id="time"><div class="tr"><button id="play"></button><div><p id="wk"></p><p id="now"></p></div><p id="dt"></p></div><input type="range" id="rng" step="0.1" aria-label="Data"><div id="ph"></div></div></section>
 </div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>(()=>{const say=t=>{const e=document.getElementById('lt');if(e)e.textContent=t};let gl=null;try{gl=document.createElement('canvas').getContext('webgl2')}catch{}if(!gl)say('Ky shfletues nuk e hap dot pamjen 3D. Provo Chrome ose Safari. / This browser cannot show the 3D view.');addEventListener('error',e=>{if(gl&&(e.target===window||e.target.tagName==='SCRIPT'))say('Pamja 3D nuk u hap. Rifresko faqen. / The 3D view did not open. Refresh the page.')},true)})()</script>
 <script type="module" src="/progress/app.js"></script>
 </body></html>
